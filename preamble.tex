@@ -1,6 +1,8 @@
 \documentclass{beamer}
 
 \usetheme{Warsaw}
+\usepackage{hyperref}
+\hypersetup{colorlinks=false, pdfborder={0 0 0}}
 \usepackage{xcolor}
 \definecolor{neteeraBG}{RGB}{248,248,248}
 \definecolor{bannercolor}{RGB}{86,114,127}
@@ -13,6 +15,10 @@
 \usepackage{tikz}
 \usepackage[absolute,overlay]{textpos}
 \usepackage{multicol}
+
+% TOC column control - default is one column, set \twocolumntoctrue before \input{title} for two columns
+\newif\iftwocolumntoc
+\twocolumntocfalse  % default: one column
 
 % Command for full page image (fits between title and footer)
 \newcommand{\fullpageimage}[1]{%

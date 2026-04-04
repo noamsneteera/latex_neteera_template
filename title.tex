@@ -2,7 +2,8 @@
   \titlepage
 \end{frame}
 
-% Table of Contents - automatically balanced in two columns
+% Table of Contents - one column by default, two columns if \twocolumntoctrue set before \input{title}
+\iftwocolumntoc
 \begin{frame}[t]{Outline}
     \vspace{-0.3cm}
     \begin{multicols}{2}
@@ -10,3 +11,10 @@
         \tableofcontents
     \end{multicols}
 \end{frame}
+\else
+\begin{frame}[t]{Outline}
+    \vspace{-0.3cm}
+    \small
+    \tableofcontents
+\end{frame}
+\fi
